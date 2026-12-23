@@ -19,7 +19,7 @@ export const hero = {
 export const short: { id: WorldId; name: string; text: string; links: Link[] }[] = [
   { id: 'argus', name: 'Argus', text: 'Watches web pages, tells you what really changed, and asks before it acts.', links: [{ text: 'Code', href: 'https://github.com/Aryapatel-007/argus' }] },
   { id: 'caveman', name: 'Caveman Code', text: 'Local models write an edit, the compiler picks the winner.', links: [{ text: 'Code', href: 'https://github.com/Aryapatel-007/caveman-code' }] },
-  { id: 'sunday', name: 'Sunday', text: 'A voice assistant for Android that wakes offline.', links: [] },
+  { id: 'sunday', name: 'Sunday', text: 'A voice assistant for Android that wakes offline.', links: [{ text: 'Code', href: 'https://github.com/Aryapatel-007/sunday' }] },
   { id: 'twine', name: 'Twine', text: 'Two AI agents have the first conversation for you.', links: [{ text: 'Code', href: 'https://github.com/Yagnik-Trivedi/dating-agent' }, { text: 'Live', href: 'https://twine-ai.vercel.app' }] },
 ]
 
@@ -58,8 +58,8 @@ export const worlds: Record<WorldId, WorldCopy> = {
       'I fine-tuned Llama 3.1 8B on 530 examples of phone actions. The loss went from 4.14 to 0.18 in about 90 minutes on an RTX 4060 laptop.',
       'The model is quantized to GGUF.',
     ],
-    stack: 'Kotlin, Llama 3.1 8B, Unsloth. The code is private.',
-    links: [],
+    stack: 'Kotlin, Llama 3.1 8B, Unsloth. The code is private for now, so ask me for access.',
+    links: [{ text: 'Sunday on GitHub', href: 'https://github.com/Aryapatel-007/sunday' }],
     off: 'If every word has force, a phone in a busy room never sits still.',
     label: 'A drawing of a phone, not the real app. It does not use your microphone.',
   },
@@ -96,9 +96,9 @@ export const aakar = {
   text: 'A five-person software startup in Ahmedabad.',
   products: [
     { name: 'Akhil Bharti', text: 'Registration and entry for the ABRSM Gujarat State Conference on 20 December 2026: sign-up, UPI payment checks, QR passes, and gate scanning that keeps working when the venue wifi does not. MERN.', link: { text: 'Akhil Bharti on GitHub', href: 'https://github.com/riship-17/akhil-bharti' } },
-    { name: 'Dakaar', text: "Restaurant billing that runs on the restaurant's own PC. Tablets connect over local wifi, and it works with no internet. MERN." },
+    { name: 'Dakaar', text: "Restaurant billing that runs on the restaurant's own PC. Tablets connect over local wifi, and it works with no internet. MERN.", link: { text: 'Dakaar on GitHub', href: 'https://github.com/Aryapatel-007/dakaar-releases' } },
     { name: 'Forge ERP', text: 'For companies that build pharmaceutical machines. Append-only ledgers and Indian GST. MERN.', link: { text: 'Forge ERP on GitHub', href: 'https://github.com/Aryapatel-007/forge-erp' } },
-    { name: 'Forge PDM', text: 'Version control for SOLIDWORKS and AutoCAD files, in active development. C#, .NET, React, PostgreSQL.' },
+    { name: 'Forge PDM', text: 'Version control for SOLIDWORKS and AutoCAD files, in active development. C#, .NET, React, PostgreSQL. The code is private for now, so ask me for access.', link: { text: 'Forge PDM on GitHub', href: 'https://github.com/Aryapatel-007/forge-pdm' } },
   ] as { name: string; text: string; link?: Link }[],
 }
 export const intern = {
