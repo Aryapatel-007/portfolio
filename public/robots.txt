@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aryapatel-dev.vercel.app/sitemap.xml
